@@ -19,16 +19,16 @@ Check out my [website](https://vtrelat.github.io)
 
 <!--automations-->
 ### Coding Activity
-_Last updated: 2026-12-01 12:39:10_
+_Last updated: 2026-12-02 18:50:34_
 
-Total coding time: 3,850 hrs 23 mins
+Total coding time: 3,853 hrs 11 mins
 
 **Most used languages**:
 
 | Language | Time | Percentage |
 | ------------- | ------------- | ------------- |
-| Lean | 2134 hrs 5 mins | 55.43% |
-| TeX | 886 hrs 13 mins | 23.02% |
+| Lean | 2134 hrs 54 mins | 55.4% |
+| TeX | 888 hrs 12 mins | 23.05% |
 | Isabelle | 253 hrs 47 mins | 6.59% |
 | sh | 170 hrs 38 mins | 4.43% |
 | Python | 108 hrs 16 mins | 2.81% |
