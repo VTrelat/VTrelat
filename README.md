@@ -2,10 +2,6 @@
 
 Check out my [website](https://vtrelat.github.io)
 
--   💻 CS engineer & INRIA PhD student at Loria, Nancy, France
--   🎓 Graduate of Mines Nancy in France
--   🎓 Specialized in _formal methods_ which I studied at TU Munich
-
 ## 📊 **Stats**
 
 | <img align="center" src="https://github-readme-stats.vercel.app/api?username=VTrelat&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" /> | <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VTrelat&layout=compact&theme=tokyonight&hide_border=true" /> |
